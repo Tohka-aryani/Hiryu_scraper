@@ -1,0 +1,12 @@
+{
+  "api_id": 12345678,
+  "api_hash": "your_api_hash_here",
+  "keywords": [
+    "keyword1",
+    "keyword2",
+    "keyword3"
+  ],
+  "channel_names": null,
+  "limit_per_channel": 100,
+  "output_file": null
+}

@@ -1,0 +1,27 @@
+# Session files (contains authentication)
+*.session
+*.session-journal
+
+# Config file with API credentials
+config.json
+
+# Output files
+telegram_scraped_*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

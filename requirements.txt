@@ -1,0 +1,6 @@
+telethon>=1.34.0
+streamlit>=1.28.0
+streamlit-option-menu>=0.3.6
+pandas>=2.0.0
+plotly>=5.17.0
+st-wordcloud
