@@ -1,4 +1,4 @@
-# Telegram Channel Message Scraper
+# Hiryu_scraper (Telegram Message Scraper & Data Analysis UI)
 
 A Python script to scrape messages from joined Telegram channels based on specified keywords using Telethon.
 
